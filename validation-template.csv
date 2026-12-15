@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 valid invoices and 0 errors,160 valid invoices and 0 errors,PASS,Command Prompt output
+T02,Missing input,0 valid invoices and 1 error,0 valid invoices and 1 error,PASS,Command Prompt output and error log
+T03,Zero quantity,1 valid invoice and 1 error,1 valid invoice and 1 error,PASS,Command Prompt output and error log
+T04,Negative unit price,1 valid invoice and 1 error,1 valid invoice and 1 error,PASS,Command Prompt output and error log

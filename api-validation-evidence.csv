@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+API01,All customer summaries,HTTP 200 with 160 invoices and 5 customers,HTTP 200 with 160 invoices and 5 customers,PASS,Swagger UI response
+API02,Valid customer summary,HTTP 200 with customer invoice summary,HTTP 200 with 32 invoices and invoice total 53356.14,PASS,Swagger UI response
+API03,Invalid customer request,HTTP 404 Customer not found,HTTP 404 Customer not found,PASS,Swagger UI response
